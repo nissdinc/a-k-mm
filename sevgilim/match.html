@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eşleştirme Oyunu 🥔</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Eşleştirme Oyunu Stilleri */
+        .match-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 30px auto;
+            max-width: 500px;
+        }
+        .match-column {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .match-card {
+            background-color: #fff3e0; 
+            padding: 5px; /* Padding azaltıldı */
+            border-radius: 8px;
+            cursor: pointer;
+            border: 2px solid #ffab91;
+            transition: all 0.3s;
+            text-align: center;
+            /* font-weight: bold; KALDIRILDI, artık yazı yok */
+        }
+        .match-card:hover {
+            background-color: #ffccbc;
+        }
+        .selected {
+            border: 3px solid #d81b60; 
+            transform: scale(1.03);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .matched {
+            background-color: #a5d6a7; 
+            pointer-events: none; 
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="heart-container">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+    
+    <div class="container">
+        <h1>Eşleştirme Zamanı!</h1>
+        <p>Bir sonraki sayfaya geçmek için önce Köfte ile Patatesleri eşleştirmelisin! 😋</p>
+        
+        <div class="match-grid">
+            <div class="match-column" id="column1"></div>
+            <div class="match-column" id="column2"></div>
+        </div>
+
+        <p id="match-message" style="margin-top: 15px; font-weight: bold; color: red;"></p>
+    </div>
+
+    <script src="match.js"></script>
+</body>
+</html>

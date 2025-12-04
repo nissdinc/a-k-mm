@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Öküzün'den Sana ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="heart-container">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <div class="container">
+        <div id="login-page">
+            <h1>AAAA KARIM GELMİŞŞ ŞİFREYİ GİR DEVAM EDELİMM.</h1>
+            <input type="text" id="password" placeholder="Şifreyi Gir (GG.AA.YYYY)">
+            <button onclick="checkPassword()">Giriş Yap</button>
+            <p id="error-message" style="color: red; margin-top: 10px;"></p>
+        </div>
+
+        <div id="content-page" style="display: none;">
+            <h2 id="question">Ben senin hep kişisel öküzün olacağım. Seni çok seviyorum, sen de beni seviyor musun?</h2>
+            
+            <div class="button-group">
+                <button id="yes-button">Evet 😻</button>
+                <button id="no-button">Hayır</button>
+            </div>
+
+            <div id="main-content" style="display: none;">
+                <h2 class="day-counter" id="day-message"></h2>
+                
+                <div class="photo-upload-area">
+                    <h3>Beraber İlk Günümüzün En Güzel Hatıraları ❤️</h3>
+                    <div class="gallery">
+                        <img src="foto1.jpg" alt="Anı Fotoğrafı 1">
+                        <img src="foto2.jpg" alt="Anı Fotoğrafı 2">
+                        <img src="foto3.jpg" alt="Anı Fotoğrafı 3">
+                    </div>
+                </div>
+
+                <h3>Bornova Metro İstasyonu (İzmir) ❤️</h3>
+                <p class="map-description">Bu seni ilk gördüğüm yer, heyecanlı heyecanlı beni beklediğin ve ilk kez seni öptüğüm yer! İyi ki varız.</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1532.7481878843588!2d27.22749969695679!3d38.4616213238612!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14bbd99806870a59%3A0xc54032a10d94f728!2sBornova%20Metro%20Istasyonu!5e0!3m2!1str!2str!4v1701625983754!5m2!1str!2str" width="400" height="300" style="border:0; margin-top: 20px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            
+                <button id="continue-button" style="margin-top: 30px;" onclick="window.location.href='match.html'">Hadi Devam Edelim, Ranch Sosumm! 🤤</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
